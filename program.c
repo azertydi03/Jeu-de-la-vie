@@ -8,6 +8,9 @@
  * Le joueur qui a le plus de cellules a la fin gagne.
  */
 
+/* Pour Visual Studio : autorise scanf (sinon erreur C4996) */
+#define _CRT_SECURE_NO_WARNINGS
+
 #include <stdio.h>
 #include <stdlib.h>   /* pour exit() */
 
